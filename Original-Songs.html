@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Original Songs - ウィーヌ</title>
+  <!-- Google Fontsから手書き風フォント「Yomogi」を読み込み -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    /* 全体の背景 */
+    body {
+      font-family: "Yomogi", "Hiragino Kaku Gothic ProN", sans-serif;
+      background-color: #e9e6df;
+      color: #2c2c2c;
+      margin: 0;
+      padding: 30px 15px;
+      line-height: 1.9;
+    }
+
+    /* メモ帳本体 */
+    .notebook {
+      max-width: 680px;
+      margin: 0 auto;
+      background-color: #fffef9;
+      /* ノート風の横罫線と左の赤い縦ライン */
+      background-image: 
+        linear-gradient(90deg, transparent 39px, #f2a7a7 39px, #f2a7a7 41px, transparent 41px),
+        linear-gradient(#e2e8f0 1px, transparent 1px);
+      background-size: 100% 100%, 100% 34px;
+      padding: 40px 30px 50px 60px;
+      border-radius: 4px;
+      box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.12);
+      border: 1px solid #dcd8ce;
+    }
+
+    /* ヘッダー（タイトル部分） */
+    header {
+      border-bottom: 2px solid #555555;
+      padding-bottom: 12px;
+      margin-bottom: 32px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.9rem;
+      color: #222222;
+      letter-spacing: 0.05em;
+    }
+
+    .back-link {
+      font-size: 0.9rem;
+      color: #0284c7;
+      text-decoration: none;
+      border: 1px dashed #0284c7;
+      padding: 2px 10px;
+      border-radius: 12px;
+      transition: background-color 0.2s;
+    }
+
+    .back-link:hover {
+      background-color: #e0f2fe;
+    }
+
+    header p {
+      margin: 6px 0 0;
+      font-size: 0.95rem;
+      color: #555555;
+    }
+
+    /* 曲ごとのメモブロック */
+    .song-entry {
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px dashed #b0b8c4;
+    }
+
+    .song-entry:last-of-type {
+      border-bottom: none;
+      margin-bottom: 10px;
+    }
+
+    .song-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+    }
+
+    .song-title {
+      font-size: 1.45rem;
+      margin: 0;
+      color: #1e293b;
+    }
+
+    .song-title::before {
+      content: "♪ ";
+      color: #d97706;
+    }
+
+    .song-date {
+      font-size: 0.9rem;
+      color: #666666;
+    }
+
+    .song-desc {
+      font-size: 1.05rem;
+      color: #333333;
+      margin: 0 0 14px;
+    }
+
+    /* オーディオプレイヤー */
+    audio {
+      width: 100%;
+      height: 40px;
+      border-radius: 4px;
+    }
+
+    /* フッター */
+    footer {
+      text-align: right;
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #666666;
+    }
+
+    footer a {
+      color: #666666;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="notebook">
+    <header>
+      <div class="header-top">
+        <h1>My Original Songs</h1>
+        <a href="https://winu-u0304.github.io/Winu-site/" class="back-link">← 公式サイトへ戻る</a>
+      </div>
+      <p>自作曲メモ / ウィーヌ (winu-u0304)</p>
+    </header>
+
+    <main>
+      <!-- ▼ 1曲目（曲を増やすときはこの .song-entry ブロックをコピー） ▼ -->
+      <article class="song-entry">
+        <div class="song-header">
+          <h2 class="song-title">First Snow</h2>
+          <span class="song-date">2026.12</span>
+        </div>
+        
+        <p class="song-desc">
+          初めて作ったオリジナル曲。冬の夜をイメージして制作しました。
+        </p>
+
+        <!-- ファイル名を First Snow.mp3 に設定 -->
+        <audio controls src="First Snow.mp3">
+          お使いのブラウザはオーディオ再生に対応していません。
+        </audio>
+      </article>
+      <!-- ▲ 1曲目ここまで ▲ -->
+
+    </main>
+
+    <footer>
+      <a href="https://winu-u0304.github.io/Winu-site/">ウィーヌの公式サイト</a> | &copy; 2026 winu-u0304
+    </footer>
+  </div>
+
+</body>
+</html>
